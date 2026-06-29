@@ -1,0 +1,16 @@
+{
+    "channelName": "频道名",
+    "durations": [
+        187,
+        176,
+        150,
+        194,
+        135,
+        125
+    ],
+    "columns": [180, 540, 900],
+    "rows": [380, 830, 1280, 1730],
+    "minWait": 15,
+    "maxWait": 300,
+    "scrollCycles": 10
+}
